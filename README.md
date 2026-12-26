@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0290-word-pattern) |
+| [0389-find-the-difference](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0389-find-the-difference) |
 ## String
 |  |
 | ------- |
@@ -28,11 +29,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [0389-find-the-difference](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0389-find-the-difference) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0015-3sum) |
 | [0242-valid-anagram](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0389-find-the-difference) |
 ## Two Pointers
 |  |
 | ------- |
@@ -55,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->

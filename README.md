@@ -20,11 +20,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0290-word-pattern) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/Sakthidevi123/Leetcode-Problems/tree/master/0290-word-pattern) |
 ## Sorting
 |  |
 | ------- |
